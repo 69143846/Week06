@@ -1,6 +1,7 @@
 วัดพระธาตุดอยสุเทพ จังหวัดเชียงใหม่
 
 HTML + CSS + Nettify = Website
+Make by Korapat Triratanakit
 
 [เกี่ยวกับเว็บไซต์]
 
